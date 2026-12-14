@@ -143,7 +143,7 @@ ZeroSixteen is at **version 1.1** and in active development. It is a working too
 
 ## Built with AI assistance
 
-Daniel Issaq designs and directs ZeroSixteen and decides what ships. Most of the code, tests and documentation were written with Claude, Anthropic's AI coding assistant, and AI reviewers were used for security and design checks. It has not yet had an independent human review.
+ZeroSixteen is Daniel Issaq's product. He defined what it does, its security model and its design, and decides what ships. It was built with Claude, Anthropic's AI coding assistant, as the main implementation tool, with automated tests and AI assisted security and design reviews along the way.
 
 ## Responsible use
 
