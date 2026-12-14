@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="ZeroSixteen. Evidence first security assessment.">
+  <rect width="1280" height="300" rx="20" fill="#0A0A0B"/>
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="19.5" fill="none" stroke="#26262B"/>
+  <g transform="translate(96 82) scale(4.25)" fill="none" stroke="#E52229" stroke-width="2.8" stroke-linecap="round">
+    <ellipse cx="16" cy="16" rx="8.5" ry="12"/><path d="M10.5 25 21.5 7"/>
+  </g>
+  <text x="270" y="152" fill="#F2F2EF" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5">ZeroSixteen</text>
+  <text x="274" y="204" fill="#C6C8CD" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27">Evidence first security assessment. Every finding cited, every report signed.</text>
+</svg>
