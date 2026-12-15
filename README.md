@@ -14,11 +14,11 @@ It is built for penetration testers, consultancies and internal security teams w
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/overview_dark.png">
-  <img alt="The ZeroSixteen assessment overview: summary cards with the open findings by severity, findings at each collection, assessment progress, findings that need attention and open findings by host" src="docs/screenshots/overview_light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/overview_donut_dark.png">
+  <img alt="The ZeroSixteen assessment overview: summary cards with the open findings by severity as a donut, findings at each collection, assessment progress, findings that need attention and open findings by host" src="docs/screenshots/overview_donut_light.png" width="100%">
 </picture>
 
-<sub>Every screenshot and the example report use synthetic lab data on private addresses.</sub>
+<sub>Shown with the open findings card in its Donut view; the dashboard opens in the Bar view by default. Every screenshot and the example report use synthetic lab data on private addresses.</sub>
 
 ## Why it is different
 
@@ -113,11 +113,10 @@ replayed  db341dde013e964fb7a723113e22b77effe3bc62c966b661f3903e9bbee651a4
 
 | Light | Dark |
 |:---:|:---:|
-| <img alt="Overview, light" src="docs/screenshots/overview_light.png"> | <img alt="Overview, dark" src="docs/screenshots/overview_dark.png"> |
+| <img alt="Overview in the default Bar view, light" src="docs/screenshots/overview_light.png"> | <img alt="Overview in the default Bar view, dark" src="docs/screenshots/overview_dark.png"> |
 | <img alt="Findings split by triage state, light" src="docs/screenshots/findings_light.png"> | <img alt="Findings split by triage state, dark" src="docs/screenshots/findings_dark.png"> |
 | <img alt="History comparing two collections, light" src="docs/screenshots/history_light.png"> | <img alt="A finding with its evidence and triage panel, dark" src="docs/screenshots/finding_dark.png"> |
 | <img alt="Overview with the sidebar collapsed, light" src="docs/screenshots/overview_collapsed_light.png"> | <img alt="Signed reports and the report generator, dark" src="docs/screenshots/reports_dark.png"> |
-| <img alt="Overview with the open findings shown as a donut, light" src="docs/screenshots/overview_donut_light.png"> | <img alt="Overview with the open findings shown as a donut, dark" src="docs/screenshots/overview_donut_dark.png"> |
 
 <p align="center">
   <img alt="The open findings card in its bar and donut views, light and dark: the same severity counts with one legend" src="docs/screenshots/open_findings_bar_donut.png" width="100%">
