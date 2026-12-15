@@ -15,7 +15,7 @@ It is built for penetration testers, consultancies and internal security teams w
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/overview_dark.png">
-  <img alt="The ZeroSixteen assessment overview: metric cards, findings at each collection, assessment progress, findings that need attention and open findings by host" src="docs/screenshots/overview_light.png" width="100%">
+  <img alt="The ZeroSixteen assessment overview: summary cards with the open findings by severity, findings at each collection, assessment progress, findings that need attention and open findings by host" src="docs/screenshots/overview_light.png" width="100%">
 </picture>
 
 <sub>Every screenshot and the example report use synthetic lab data on private addresses.</sub>
@@ -83,7 +83,7 @@ flowchart TB
 
 * **Local first.** Everything runs on the operator's machine. There is no cloud service, account or telemetry, and it needs no internet connection.
 * **One source of truth.** Reports, exports, history and archives are all derived from the evidence ledger, which is why they can be verified and rebuilt.
-* **Dashboard.** Light and dark themes with a system setting, keyboard accessible, and usable without JavaScript. It listens only on the local machine.
+* **Dashboard.** Light and dark themes with a system setting, keyboard accessible, and usable without JavaScript. Severity is shown the same way everywhere, as a label with a colour marker, and the open findings breakdown can be viewed as a bar or a donut. It listens only on the local machine.
 
 ## Example report
 
@@ -100,13 +100,13 @@ A complete client report generated from the synthetic lab data: [**example_repor
 Checking that same report offline, then rebuilding it from its evidence (real output from the lab assessment, shortened):
 
 ```text
-$ zerosixteen verify rpt_e74b301ed1bb.pdf
-OK rpt_e74b301ed1bb.pdf signed by 5704ba6069b593c1 (pinned key)
+$ zerosixteen verify rpt_d7ada55c5499.pdf
+OK rpt_d7ada55c5499.pdf signed by 2d9c27c31bd9e5da (pinned key)
 
-$ zerosixteen replay rpt_e74b301ed1bb
-MATCH report rpt_e74b301ed1bb (pdf) from 5 evidence item(s)
-recorded  c30e9cb6acf811567c95e03aaf9689e29a7bb900a3cbc6c8c75356a473d038d0
-replayed  c30e9cb6acf811567c95e03aaf9689e29a7bb900a3cbc6c8c75356a473d038d0
+$ zerosixteen replay rpt_d7ada55c5499
+MATCH report rpt_d7ada55c5499 (pdf) from 5 evidence item(s)
+recorded  db341dde013e964fb7a723113e22b77effe3bc62c966b661f3903e9bbee651a4
+replayed  db341dde013e964fb7a723113e22b77effe3bc62c966b661f3903e9bbee651a4
 ```
 
 ## Screenshots
@@ -117,6 +117,13 @@ replayed  c30e9cb6acf811567c95e03aaf9689e29a7bb900a3cbc6c8c75356a473d038d0
 | <img alt="Findings split by triage state, light" src="docs/screenshots/findings_light.png"> | <img alt="Findings split by triage state, dark" src="docs/screenshots/findings_dark.png"> |
 | <img alt="History comparing two collections, light" src="docs/screenshots/history_light.png"> | <img alt="A finding with its evidence and triage panel, dark" src="docs/screenshots/finding_dark.png"> |
 | <img alt="Overview with the sidebar collapsed, light" src="docs/screenshots/overview_collapsed_light.png"> | <img alt="Signed reports and the report generator, dark" src="docs/screenshots/reports_dark.png"> |
+| <img alt="Overview with the open findings shown as a donut, light" src="docs/screenshots/overview_donut_light.png"> | <img alt="Overview with the open findings shown as a donut, dark" src="docs/screenshots/overview_donut_dark.png"> |
+
+<p align="center">
+  <img alt="The open findings card in its bar and donut views, light and dark: the same severity counts with one legend" src="docs/screenshots/open_findings_bar_donut.png" width="100%">
+</p>
+
+<sub>The open findings card in its two views, Bar (the default) and Donut, in light and dark. Both show the same counts.</sub>
 
 <p align="center">
   <img alt="Overview on a phone, light" src="docs/screenshots/mobile_light.png" width="30%">
@@ -130,7 +137,7 @@ ZeroSixteen is at **version 1.1** and in active development. It is a working too
 
 **Tested so far**
 
-* An automated suite of 715 tests covering collection, scope enforcement, the evidence chain, signing, replay, triage, history, archiving, every export format and the dashboard.
+* An automated suite of 731 tests, run on Python 3.11, 3.12 and 3.13, covering collection, scope enforcement, the evidence chain, signing, replay (including reports made by an earlier build), triage, history, archiving, every export format and the dashboard.
 * Hostile input tests: malformed and oversized files, injection attempts in banners and pages, forged requests to the dashboard.
 * The dashboard in both themes on desktop and phone sizes, keyboard use and use without JavaScript, in Chrome.
 
